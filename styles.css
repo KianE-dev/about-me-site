@@ -28,6 +28,7 @@ body.song-gen-page
   display: inline;
   margin: 0 50px;
   font-size: 100%;
+  font: normal 150% Bricolage Grotesque, Google Sans, sans-serif;
   line-height: 1.5em;
 }
 h1
@@ -36,15 +37,22 @@ h1
 }
 .main-page-header
 {
-  font: normal 120% 'Quicksand', Google Sans, serif;
+  font: normal 120% Quicksand, Google Sans, serif;
 }
 .main-page-p
 {
-  font: normal 110% 'Bricolage Grotesque', Google Sans, sans-serif;
+  font: normal 110% Bricolage Grotesque, Google Sans, sans-serif;
 }
 .socials-list ul
 {
   list-style: none;
+  text-align: center;
+  font-size: 150%;
+  line-height: 1.5em;
+}
+.socials-list li
+{
+  text-align: center;
   font-size: 150%;
   line-height: 1.5em;
 }
