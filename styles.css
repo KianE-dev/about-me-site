@@ -52,12 +52,22 @@ h1
 {
   font: normal 150% Bricolage Grotesque, Google Sans, serif;
 }
-.main-page-images img
+.main-page-images 
 {
-  width: 50%;
-  height: 50%;
-  display: inline;
-} 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 10px; 
+  max-width: 800px; 
+}
+
+.main-page-images img 
+{
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1; 
+  object-fit: cover; 
+  display: block; 
+}
 a
 {
   text-decoration: none;
