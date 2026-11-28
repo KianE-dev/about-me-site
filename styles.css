@@ -29,11 +29,49 @@ body.song-gen-page
   font-size: 100%;
   line-height: 1.5em;
 }
+h1
+{
+  text-align: center;
+}
+.main-page-header
+{
+  font: normal 120% Quicksand, Google Sans, serif;
+}
+.main-page-p
+{
+  font: normal 110% Bricolage Grotesque, Google Sans, sans-serif;
+}
+.socials-list
+{
+  list-style: none;
+  font-size: 150%;
+  line-height: 1.5em;
+}
+.socials-header
+{
+  font: normal 150% Bricolage Grotesque, Google Sans, serif;
+}
+.main-page-images
+{
+  display: inline;
+} 
 a
 {
   text-decoration: none;
 }
 a : visited
 {
-  color: #0000ff;
+  color: #22dd8c;
+}
+.nav-bar a : hover
+{
+  color: #f00;
+}
+.nav-bar a : active
+{
+  color: #f00;
+}
+.nav-bar a : visited
+{
+  color: #000000;
 }
