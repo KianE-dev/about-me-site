@@ -26,9 +26,9 @@ body.song-gen-page
 .nav-bar li
 {
   display: inline;
-  margin: 0 50px;
+  margin: 0 40px;
   font-size: 100%;
-  font: normal 150% Bricolage Grotesque, Google Sans, sans-serif;
+  font: normal 135% Bricolage Grotesque, Google Sans, sans-serif;
   line-height: 1.5em;
 }
 h1
