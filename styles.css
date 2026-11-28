@@ -1,3 +1,4 @@
+@import url('https://googleapis.com');
 body.main-page
 {
   background-color: #4a4082;
@@ -35,13 +36,13 @@ h1
 }
 .main-page-header
 {
-  font: normal 120% Quicksand, Google Sans, serif;
+  font: normal 120% 'Quicksand', Google Sans, serif;
 }
 .main-page-p
 {
-  font: normal 110% Bricolage Grotesque, Google Sans, sans-serif;
+  font: normal 110% 'Bricolage Grotesque', Google Sans, sans-serif;
 }
-.socials-list
+.socials-list ul
 {
   list-style: none;
   font-size: 150%;
