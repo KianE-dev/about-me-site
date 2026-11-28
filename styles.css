@@ -54,8 +54,8 @@ h1
 }
 .main-page-images img
 {
-  max-width: 50%;
-  height: auto;
+  width: 50%;
+  height: 50%;
   display: inline;
 } 
 a
