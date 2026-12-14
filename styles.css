@@ -35,6 +35,14 @@ h1
 {
   text-align: center;
 }
+h2
+{
+  font: normal 105% Bricolage Grotesque, Google Sans, sans-serif;
+}
+h3
+{
+  font: normal 105% Bricolage Grotesque, Google Sans, sans-serif;
+} 
 .main-page-header
 {
   font: normal 120% Quicksand, Google Sans, serif;
@@ -42,6 +50,7 @@ h1
 .main-page-p
 {
   font: normal 110% Bricolage Grotesque, Google Sans, sans-serif;
+  color: #000000;
 }
 .socials-list ul
 {
@@ -64,7 +73,8 @@ h1
 .main-page-images 
 {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); 
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: repeat(2, 1fr);
   gap: 10px; 
   max-width: 800px; 
 }
@@ -75,6 +85,10 @@ h1
   aspect-ratio: 1 / 1; 
   object-fit: cover; 
   display: block; 
+}
+.project-page-p
+{
+  font: normal 100% Bricolage Grotesque, Google Sans, sans-serif;
 }
 .project-images img
 {
