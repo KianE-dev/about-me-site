@@ -111,10 +111,6 @@ a:visited
 {
   color: #22dd8c;
 }
-.nav-bar a
-{
-  transition: color 0.3s ease;
-} 
 .nav-bar a:hover
 {
   color: #f00;
