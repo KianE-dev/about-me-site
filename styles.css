@@ -107,19 +107,23 @@ a
 {
   text-decoration: none;
 }
-a : visited
+a:visited
 {
   color: #22dd8c;
 }
-.nav-bar a : hover
+.nav-bar a
+{
+  transition: color 0.3s ease;
+} 
+.nav-bar a:hover
 {
   color: #f00;
 }
-.nav-bar a : active
+.nav-bar a:active
 {
   color: #f00;
 }
-.nav-bar a : visited
+.nav-bar a:visited
 {
   color: #000000;
 }
