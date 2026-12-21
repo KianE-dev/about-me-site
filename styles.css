@@ -100,8 +100,9 @@ h3
 }
 .hobby-images img
 {
-  width: 20%;
-  height: 20%;
+  width: 50%;
+  height: auto;
+  aspect-ratio: 1/1;
   float: right;
 }
 .hobby-page-p
