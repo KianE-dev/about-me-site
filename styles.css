@@ -104,7 +104,12 @@ h3
   height: 20%;
   float: right;
 }
-.hobby-page-p
+.hobby
+{
+  display: flow-root;
+  margin-bottom: 20px;
+}
+.hobby p
 {
   width: 75%
 } 
