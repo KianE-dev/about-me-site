@@ -13,7 +13,7 @@ body.project-page
 }
 body.song-gen-page
 {
-  background-color: #dc7823;
+  background-color: #45ba5a;
 }
 .nav-bar ul
 {
@@ -116,7 +116,7 @@ h3
 }
 .other-facts ul
 {
-  list-style-type: "->";
+  list-style-type: "-> ";
 }
 .other-facts li
 {
