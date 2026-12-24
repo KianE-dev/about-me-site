@@ -111,8 +111,13 @@ h3
 }
 .hobby p
 {
-  width: 75%
-} 
+  width: 75%;
+  font: normal 95% Bricolage Grotesque, Google Sans, sans-serif;
+}
+.other-facts ul
+{
+  list-style-type: "->";
+}
 a
 {
   text-decoration: none;
