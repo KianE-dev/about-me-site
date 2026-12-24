@@ -118,6 +118,10 @@ h3
 {
   list-style-type: "->";
 }
+.other-facts li
+{
+  font: normal 105% Bricolage Grotesque, Google Sans, sans-serif;
+}
 a
 {
   text-decoration: none;
