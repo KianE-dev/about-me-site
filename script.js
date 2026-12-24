@@ -33,6 +33,7 @@ class Song
   {
     return `${description}`;
   }
+}
   // create instances of song class here
   // put them all in an array here
   const myForm=document.querySelector('.input-form');
