@@ -52,7 +52,6 @@ class Song
     e.preventDefault();
     if (numInput.value>0 && numInput.value<=1000)
     {
-      //console.log("success");
       // retrieve array element based on passed in song num here
       songTitle.textContent=song.getTitle();
       songImage.src=song.getImageFile();
@@ -61,6 +60,7 @@ class Song
       songLink2.href=song.getLink2();
       songLink3.href=song.getLink3();
       document.querySelector('#song-display').style.display='block';
+      numInput.value='';
     }
     else
     {
