@@ -142,3 +142,7 @@ a:visited
 {
   color: #000000;
 }
+#song-display
+{
+  display: none;
+} 
