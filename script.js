@@ -34,7 +34,7 @@ class Song
     return this.description;
   }
 }
-  const song1= new Song('Heaven to Me', 'https://open.spotify.com/track/4Z1ZlABSKDlVByJL3y5OVs', 'https://music.apple.com/us/song/heaven-to-me/1679455199', 'https://www.youtube.com/watch?v=wm_hfvgakcM', 'Heaven to Me Cover.png', "This has been my favorite song ever since its release in Spring 2023. Tyler raps what heaven means now, how he sees it in the future when he has kids, and when he was a kid. He raps over a sample of John Legend's 2006 song called Heaven which is mixed with drums and background vocals to create a very bright and warm instrumental. Tyler has very different values/priorites at each stage of life but they all defined heaven for him and I find that very inspiring. I believe that every one should strive for their heaven.");
+  const song= new Song('Heaven to Me', 'https://open.spotify.com/track/4Z1ZlABSKDlVByJL3y5OVs', 'https://music.apple.com/us/song/heaven-to-me/1679455199', 'https://www.youtube.com/watch?v=wm_hfvgakcM', 'Heaven to Me Cover.png', "This has been my favorite song ever since its release in Spring 2023. Tyler raps what heaven means now, how he sees it in the future when he has kids, and when he was a kid. He raps over a sample of John Legend's 2006 song called Heaven which is mixed with drums and background vocals to create a very bright and warm instrumental. Tyler has very different values/priorites at each stage of life but they all defined heaven for him and I find that very inspiring. I believe that every one should strive for their heaven.");
   // create instances of song class here (Every 10-15 song, put a song from top 5 (Tyler, Kanye, Kali, Bruno or Anderson)
   // put them all in an array here
   const myForm=document.querySelector('.input-form');
