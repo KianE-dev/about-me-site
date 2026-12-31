@@ -244,6 +244,49 @@ const song104=new Song('I Need A Dollar by Aloe Blacc','https://open.spotify.com
 
 const song105=new Song('Go Tell It by Sunday Service Choir','https://open.spotify.com/track/3KLba6NmXhTMfVuI3COpt4','https://music.apple.com/us/song/go-tell-it/1769212318','https://www.youtube.com/watch?v=UngNYg5JNIY','Image file goes here',"This celebratory song revolves around the birth of Jesus Christ.");
 
+const song106=new Song('Save Me A Spot by Pippotchi','https://open.spotify.com/track/4GyjXvhHeEzEf9wCecD8ub?si=3d79bc39369649a9','https://music.apple.com/us/song/save-me-a-spot/1797203238','https://www.youtube.com/watch?v=vVY8V2MTmuQ','Image file goes here',"Pippotchi dedicates this song to his late father who pass away a few years before this song dropped, asking him to save him a spot in heaven when his time on Earth is finished.");
+
+const song107=new Song('TORE UP by Don Toliver','https://open.spotify.com/track/1jKXjxMWlq4BhH6f9GtZbu','https://music.apple.com/us/song/tore-up/1758981585','https://www.youtube.com/watch?v=PvtQwxZJmL8','Image file goes here',"On Don Toliver's album 'Hardstone Psycho', he does a lot of experimentation with his sound and it is apparent in this song. A grand combination of rock and rap that could any place into a moshpit.");
+
+const song108=new Song('HELICOPTER by A$AP Rocky','https://open.spotify.com/album/3RqGpx3OPRVlRdVEMCh0Wf','https://music.apple.com/us/song/helicopter/1862935158','https://www.youtube.com/watch?v=g1-46Nu3HxQ','Image file goes here', "One of the lead singles of A$AP Rocky's 2026 album 'Don't be Dumb'. High energy beat and clever wordplay from Rocky. Just wish the rest of the album was at the same level.");
+
+const song109=new Song('HILARIOUS by $NOT featuring Cochise','https://open.spotify.com/album/2O3Ucp3isxbLXo87AQkmLl','https://music.apple.com/us/album/hilarious-feat-cochise-single/1753114550','https://www.youtube.com/watch?v=NSPxLobcBAw','Image file goes here',"In 2021, these 2 artists made a song together called 'Tell 'Em' and they defined the summer with that song in the world of hip-hop. 3 years later, they created this upbeat banger of a song. It doesn't beat tell 'em for me but still amazing chemistry from these 2 even after some years.");
+
+const song110=new Song('Airbender by Anderson .Paak & Cordae','https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8','https://music.apple.com/us/song/airbender/6812869311','https://www.youtube.com/watch?v=0Et2GIFVOfU','Image file goes here',"These 2 artists have been collaborating for 10 years up to this point and their chemistry was apparent from the beginning. In October 2026, these 2 finally made a collab album and this song is one of the strongest from it. These 2 exchange lines in the chorus and it flows so seemlessly.");
+
+const song111=new Song('The Hillbillies by Baby Keem & Kendrick Lamar','https://open.spotify.com/track/1h6w4POXM2LfG4ZD4xUfZQ','https://music.apple.com/us/album/the-hillbillies-single/1690887530','https://www.youtube.com/watch?v=Yhivl6fln3s','Image file goes here',"Another strong duet song by Keem and Kendrick. Very unique music video as well.");
+
+const song112=new Song('THE GREATEST by Billie Eilish','https://open.spotify.com/track/6TGd66r0nlPaYm3KIoI7ET?autoplay_ok=1','https://music.apple.com/us/song/the-greatest/1739659145','https://www.youtube.com/watch?v=WkdQhfDRBKs','Image file goes here',"In this song, Billie speaks about a toxic relationship that she had where her partner ignored all of her admiration, attention, etc. for sexual pleasures. This made her wonder if enduring all of that pain has made her 'greatest'.");
+
+const song113=new Song('half enough by key vs. locket','https://open.spotify.com/track/7CiwrxlqqEbhGhhw8Da6Ls','https://music.apple.com/us/song/half-enough/1807326637','https://www.youtube.com/watch?v=A2Nd7J_pgkQ','Image file goes here',"In this emo-inspired rock song, the artist switches from English to Portguese in the intro and outro, showing their song writing diversity. Don't let the intro scare you too much, it's just in reverse.");
+
+const song114=new Song("I'll Show You by Chicocurlyhead & Yuna",'https://open.spotify.com/track/3YMpqqttldtinT0F9cAbjJ','https://music.apple.com/jp/album/ill-show-you-single/1762789944?l=en-US','https://www.youtube.com/watch?v=8JyS1ex17Ug','Image file goes here',"Chico and Yuna effortlessly switch between Spanish and English, showcasing their diversity while delivering over a smooth latin-inspired RNB instrumental.");
+
+const song115=new Song('Cry For Me by Magdalena Bay','https://open.spotify.com/track/4rVs9KjC3YVA7v54kVSHUV','https://music.apple.com/us/song/cry-for-me/1751414771','','Image file goes here',"I absolutely love the instrumental of this track; futuristic with classical elements mixed in. The violin really does it for me. I also enjoy the vocal performance.");
+
+const song116=new Song('The Bold Arrow Of Time by Tame Impala','https://open.spotify.com/track/3ZeD6bGAkD3VKg8BFWWoZt','https://music.apple.com/us/song/the-bold-arrow-of-time/1439752060','https://www.youtube.com/watch?v=IRnemMCDVNk','Image file goes here',"As the title suggests, this track explores the nature of time and how the arrows on the clock are so definite even though time is one of the most complex concepts of physics.");
+
+const song117=new Song('The Ballad of Matt & Mica by Magdalena Bay','https://open.spotify.com/track/3k0nTeiMUDMXMhB2kvbK8a','https://music.apple.com/us/song/the-ballad-of-matt-mica/1751414773','https://www.youtube.com/watch?v=PE6yDzNQ0Ac','Image file goes here',"Magdalena Bay is a duo in the realm of pop, more specifically alt-pop, comprising of Mica Tenenbaum and Matthew Lewin. The singer, Mica, speaks about their partnership, musical and romantic, in this track and how surprising it was to her.");
+
+const song118=new Song('All I Need by Radiohead','https://open.spotify.com/track/5Qv2Nby1xTr9pQyjkrc94J','https://music.apple.com/us/song/all-i-need/1109715293','https://www.youtube.com/watch?v=FM7ALFsOH4g','Image file goes here',"The singer explores his feelings toward a person and how he completely depends on the for their stability. I also absolutely love the piano work in this song.");
+
+const song119=new Song('is this my life by Angelo Mota','https://open.spotify.com/album/4TdQqnYKKsou7eHxpPGrRK','https://music.apple.com/us/album/is-this-my-life-single/1892817062','https://www.youtube.com/watch?v=4dpeNDt-Us8','Image file goes here',"Another song that I got from Tiktok and it's one of the best I've heard. In this anthemic hip-hop song, the artist questions their place in society and the current socioeconomical state of the world in general.");
+
+const song120=new Song('The Red Carpet by Larry June & Jay Worthy','https://open.spotify.com/track/18yCqlbIkeviRWS2lxxXJv','https://music.apple.com/us/song/the-red-carpet-feat-lndn-drgs/1551703908','https://www.youtube.com/watch?v=KSJTwHtYTCo','Image file goes here',"The title is very fitting for this song because as soon as you press play on this track, you are transported to a gala with Larry and Jay being the hosts.");
+
+const song121=new Song('Janice by detahjae & Ari & MARKTWOO','https://open.spotify.com/track/4iTne5kN0HsQTAVHMA3CHQ','https://music.apple.com/us/song/janice-feat-marktwoo-airi/1849454499','https://www.youtube.com/watch?v=U09G1nyw69I','Image file goes here',"The main artist, detahjae, was actually a popular content creator on Tiktok before this song released. Apparently, he had a hidden talent in music because this is an AMAZING debut song.");
+
+const song122=new Song('just dance by blxkout','https://open.spotify.com/album/6nTtYmCBbOEoiNLx9VmwLl','https://music.apple.com/ph/album/just-dance-single/1847502552','https://www.youtube.com/watch?v=x7I0KBbM_uI','Image file goes here',"One of the grooviest songs I've heard. There's something so hypnotic about this song; I often catch myself listening to this song 2-3 times everytime it comes on my shuffle.");
+
+const song123=new Song('Weak by Sunday Service Choir','https://open.spotify.com/track/77Ozvyd5Hb2JelgPAefv5I','https://music.apple.com/us/song/weak/1492874585','https://www.youtube.com/watch?v=8FmX2KKmKLQ','Image file goes here',"This track explores how free and joyful you feel when you are in the presence of the Lord.");
+
+const song124=new Song("Can't Get Enough by Alissia & Anderson .Paak",'https://open.spotify.com/track/0PwnRyHJmTDCryt2Fkaqok','https://music.apple.com/jp/album/cant-get-enough-from-original-motion-picture-k-pops-single/6777208587?l=en-US','https://www.youtube.com/watch?v=XJ7cdE0PpPI','Image file goes here',"A lighthearted romantic song with elements of pop and funk.");
+
+const song125=new Song('2000 EXCURSION by Travis Scott featuring Don Toliver & Sheck Wes','https://open.spotify.com/track/6ZZPDMFDB5pCYlzGM79uzf','https://music.apple.com/us/song/2000-excursion/1887965545','https://www.youtube.com/watch?v=dwuYa2DcC-o','Image file goes here',"Travis Scott samples one of Kanye West's biggest songs 'POWER' and gives a great performance. The chorus was delivered by Don Toliver and adds a level of trippiness to the track. Sheck Wes also brought in a good performance.");
+
+const song126=new Song('Only by Sampha','','','','Image file goes here',"");
+  
+
   // create instances of song class here (Every 10 songs, put a song from top 7 (Tyler, Kanye, Kali, Bruno, Anderson, Zeshan and, Larry)
   // Try to make 25 instances a day                    
   // Make sure that song covers are 500x500 px
