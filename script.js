@@ -284,7 +284,17 @@ const song124=new Song("Can't Get Enough by Alissia & Anderson .Paak",'https://o
 
 const song125=new Song('2000 EXCURSION by Travis Scott featuring Don Toliver & Sheck Wes','https://open.spotify.com/track/6ZZPDMFDB5pCYlzGM79uzf','https://music.apple.com/us/song/2000-excursion/1887965545','https://www.youtube.com/watch?v=dwuYa2DcC-o','Image file goes here',"Travis Scott samples one of Kanye West's biggest songs 'POWER' and gives a great performance. The chorus was delivered by Don Toliver and adds a level of trippiness to the track. Sheck Wes also brought in a good performance.");
 
-const song126=new Song('Only by Sampha','','','','Image file goes here',"");
+const song126=new Song('Only by Sampha','','','','Image file goes here',"This song is very unique in Sampha's discograpy as its louder than most of his music, using very punchy sounds rather than soft piano keys or violins.");
+
+const song127=new Song('Best Time by Brent Faiyaz','','','','Image file goes here',"");
+
+const song128=new Song('Last Man Standing - Jersey Mix by 7fiendss','','','','Image file goes here',"Just a fun song I got from TikTok.");
+
+const song129=new Song('Left & Right by Gael Stone','','','','Image file goes here',"");
+
+const song130=new Song('Lonely Man by Zeshan B.','','','Image file goes here',"Zeshan explains his feelings toward romance and how he feels how he cannot find any romantic partners. Amazing vocal performance from Zeshan and I also really enjoy the horns all over the song.");
+
+const song131=new Song(':(failure(: by Lil Yachty','','','','Image file goes here',"In this interlude, Yachty explores the feeling you get when you fail and encourages the listener to not be discourged by failure. He explains how through failure is how we grow and everyone fails at some point in their lives.");
   
 
   // create instances of song class here (Every 10 songs, put a song from top 7 (Tyler, Kanye, Kali, Bruno, Anderson, Zeshan and, Larry)
